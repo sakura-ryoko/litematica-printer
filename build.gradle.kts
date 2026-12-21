@@ -84,13 +84,14 @@ tasks.withType<ProcessResources> {
 
 tasks.register("copyJar") {
     // Specify that this task runs after the 'build' task
-    dependsOn("build")
+    dependsOn("remapJar")
 
     // Specify the task's action
     doLast {
+        val sourceJar = tasks.named<net.fabricmc.loom.task.RemapJarTask>("remapJar").get().archiveFile.get().asFile
         val destination = file("build/${archives_base_name}-${minecraft_version}-${mod_version}.jar")
-        file("build/libs/litematica-printer.jar").copyTo(destination, true)
-        println("Copied output to ${destination.absolutePath}")
+        sourceJar.copyTo(destination, true)
+        println("Copied ${sourceJar.name} to ${destination.absolutePath}")
     }
 }
 
