@@ -33,7 +33,7 @@ public class Guides {
                 RepeaterBlock.class, ComparatorBlock.class, RedstoneWireBlock.class, RedstoneTorchBlock.class,
                 BambooStalkBlock.class, CactusBlock.class, SaplingBlock.class, ScaffoldingBlock.class,
                 PointedDripstoneBlock.class,
-                CrossCollisionBlock.class, DoorBlock.class, TrapDoorBlock.class, FenceGateBlock.class,
+                CrossCollisionBlock.class, WallBlock.class, ChorusPlantBlock.class, DoorBlock.class, TrapDoorBlock.class, FenceGateBlock.class,
                 ChestBlock.class,
                 SnowLayerBlock.class, SeaPickleBlock.class, CandleBlock.class, LeverBlock.class, EndPortalFrameBlock.class,
                 NoteBlock.class, CampfireBlock.class, PoweredRailBlock.class, LeavesBlock.class,
